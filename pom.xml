@@ -22,6 +22,9 @@
         <module>services/event-service</module>
         <module>services/inventory-service</module>
         <module>services/booking-service</module>
+        <module>services/payment-service</module>
+        <module>services/ticket-service</module>
+        <module>services/notification-service</module>
     </modules>
 
     <properties>
