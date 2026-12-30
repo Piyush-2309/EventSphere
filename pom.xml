@@ -19,6 +19,7 @@
 
     <modules>
         <module>services/identity-service</module>
+        <module>services/event-service</module>
     </modules>
 
     <properties>
